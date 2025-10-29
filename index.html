@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./styles.css">
+     
+</head>
+<body>
+    <h1 id="header-title">Biblioteca ULBS</h1>
+    <p>Intra intr-o lume plina de imaginatie!</p>
+
+    <button id="toggleList">Hide list</button>
+
+        <div class="Categories-cards">
+
+            <button class="bt-drama">Drama</button>
+            <button class="bt-romantic">Romance</button>
+            <button class="bt-action">Action</button>
+            <button class="bt-all">All</button>
+
+        </div>
+
+
+        <div id="list-books">
+            <ul class="drama-books">
+                <li >Hamlet , William Shakespeare <button class="remove">Remove</button></li>
+                <li >La casa de Bernarda Alba ,Federico García Lorca <button class="remove">Remove</button></li>
+                <li>Othello , William Shakespeare <button class="remove">Remove</button></li>
+                <li>Antigona , Sofocle <button class="remove">Remove</button></li>
+                <li>Regele Lear , William Shakespeare <button class="remove">Remove</button></li>
+            </ul>
+            
+            <ul class="romantic-books">
+                <li>Orgullo y prejuicio , Jane Austen <button class="remove">Remove</button></li>
+                <li>Romeo y Julieta , William Shakespeare <button class="remove">Remove</button></li>
+                <li>Cumbres borrascosas , Emily Brontë <button class="remove">Remove</button></li>
+                <li>Anna Karenina , Lev Tolstoi <button class="remove">Remove</button></li>
+                <li>Jane Eyre , Charlotte Brontë <button class="remove">Remove</button></li>
+            </ul>
+
+    
+            <ul class="action-books">
+                 <li>Los tres mosqueteros , Alexandre Dumas <button class="remove">Remove</button></li>
+                 <li>El conde de Montecristo , Alexandre Dumas <button class="remove">Remove</button></li>
+                 <li>La isla del tesoro , Robert Louis Stevenson <button class="remove">Remove</button></li>
+                 <li>Veinte mil leguas de viaje submarino , Julio Verne <button class="remove">Remove</button></li>
+                 <li>Las aventuras de Tom Sawyer , Mark Twain <button class="remove">Remove</button></li>
+            </ul>
+
+        </div>
+       
+
+        <p class="search" id ="title-book">Cauta Cartea:</p>
+        <input type="text" class="seatch" id="inpt-search">
+         <p class="hide eroare-search-inpt" id="err-search">eroare</p>
+         <button class="search" id="btn-search">search</button>
+
+
+
+
+
+
+    <script src="app.js"></script>
+  
+
+</body>
